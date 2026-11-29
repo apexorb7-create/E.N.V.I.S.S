@@ -1,0 +1,6 @@
+{
+  "name": "E.N.V.I.S.S",
+  "description": "Environmental Intelligence & Scenario Simulation System — Sun'iy yo'ldosh ma'lumotlari, GIS va AI yordamida ekotizimlarning tarixiy o'zgarishlarini tahlil qilish va tiklash ssenariylarini simulyatsiya qilish platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
